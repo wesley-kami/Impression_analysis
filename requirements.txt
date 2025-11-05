@@ -1,0 +1,10 @@
+# Core dependencies
+transformers==4.57.1
+rich==14.2.0
+pandas==2.3.3
+
+# Progress bars and utilities
+tqdm>=4.65.0
+
+# Testing dependencies (optional)
+pytest==8.0.0
